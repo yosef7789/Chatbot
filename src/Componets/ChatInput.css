@@ -1,0 +1,19 @@
+.input{
+    font-size: 1.5rem;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border-width: 1px;
+
+    flex-grow: 1;
+}
+.btn{
+    font-size:1.8rem;
+    padding: 10px 15px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(41, 133, 41);
+    color: white;
+    cursor: pointer;
+
+}
